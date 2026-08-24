@@ -1,0 +1,55 @@
+body {
+    font-family: 'Comic Sans MS', 'Trebuchet MS', sans-serif;
+    background: #fdf6ec;
+    color: #333;
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+h1 { color: #e8622c; }
+.card {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 30px;
+    margin: 20px 0;
+}
+.btn {
+    display: inline-block;
+    background: #e8622c;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 28px;
+    font-size: 1.1em;
+    cursor: pointer;
+    text-decoration: none;
+    margin: 8px;
+}
+.btn:hover { background: #c94f1e; }
+.btn-secondary {
+    background: #6c9bd1;
+}
+.btn-secondary:hover { background: #4f7fb3; }
+input[type=text], input[type=number], input[type=password], select, input[type=date] {
+    font-size: 1.1em;
+    padding: 10px;
+    border-radius: 8px;
+    border: 2px solid #ddd;
+    margin: 8px 0;
+    width: 90%;
+    max-width: 300px;
+}
+.question {
+    font-size: 3em;
+    margin: 30px 0;
+    color: #2c3e50;
+}
+table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+th, td { padding: 10px; border-bottom: 1px solid #eee; text-align: left; }
+.correct { color: green; font-weight: bold; }
+.wrong { color: #c0392b; font-weight: bold; }
+.progress { color: #888; margin-bottom: 10px; }
+nav { margin-bottom: 20px; }
+nav a { margin: 0 10px; color: #6c9bd1; text-decoration: none; }
